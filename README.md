@@ -20,12 +20,9 @@ Plataforma para gestionar flotas de drones: planifica misiones y sigue la teleme
 
 - **Tecnologías:** Python (FastAPI), MAVLink/DroneKit, ArduPilot SITL, PostgreSQL, Firebase, Docker, Nginx, Leaflet y CesiumJS
 - **Infraestructura:** Proxmox VE (VM y LXC), redes virtuales aisladas y firewall con política de denegar por defecto (PVE Firewall + UFW)
-- 🔗 [Ver repositorio](https://github.com/TU_USUARIO/agrodrone)
 
 ### 🏁 WRC · Gestión de campeonatos
 Web PHP/MySQL con roles de usuario, login con bcrypt, procedimientos almacenados y triggers.
-
-- 🔗 [Ver repositorio](https://github.com/TU_USUARIO/wrc)
 
 ## 🛠️ Competencias
 
@@ -52,5 +49,4 @@ Web PHP/MySQL con roles de usuario, login con bcrypt, procedimientos almacenados
 
 ## 📫 Contacto
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TU_PERFIL)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:TU_CORREO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)]((https://www.linkedin.com/in/dragos-mihail-batin-01045b154 )
