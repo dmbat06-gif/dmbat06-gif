@@ -1,8 +1,5 @@
 <h1 align="center">Hola, soy Dragos 👋</h1>
 
-<p align="center">
-  <img src="./foto.jpg" alt="Dragos Mihail Batin" width="150" />
-</p>
 
 <p align="center">
   <b>Estudiante de Administración de Sistemas Informáticos en Red (ASIR)</b><br/>
