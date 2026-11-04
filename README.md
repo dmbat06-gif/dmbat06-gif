@@ -49,4 +49,4 @@ Spanish (native) · Romanian (native) · Catalan (professional) · English (B2)
 
 If you work in networking, infrastructure or cybersecurity, I'd be happy to talk.
 
-[LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-URL)
+[LinkedIn](www.linkedin.com/in/dragos-mihail-batin-01045b154)
