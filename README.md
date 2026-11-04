@@ -1,52 +1,52 @@
-<h1 align="center">Hola, soy Dragos 👋</h1>
+# Hi, I'm Dragos 👋
 
+I've always needed to understand how things work behind the scenes. That curiosity took me from a 24/7 alarm monitoring centre into IT, and now into networking and security.
 
-<p align="center">
-  <b>Estudiante de Administración de Sistemas Informáticos en Red (ASIR)</b><br/>
-  Redes · Linux · Ciberseguridad · Drones<br/>
-  📍 Barcelona, España
-</p>
+I learn best by building: I set things up myself, break them and fix them again. Most of what you'll find here started that way.
 
----
+## 🔭 Right now
 
-## 🎯 Sobre mí
+- 🌐 **Network Administrator Intern at NTT DATA**, in the banking area, working with Check Point, Palo Alto, Cisco and Cisco ACI
+- 🎓 Studying **CFGS ASIR** (Networked Computer Systems Administration) and a **Bachelor's in Computer Engineering at UOC**, at the same time
+- 🚁 Building **Alba Aérea**, my final project: a fleet management platform for agricultural drones
 
-Hago prácticas en **NTT Data**, en gestión de banca y ciberseguridad, trabajando con firewalls **Check Point** y **Palo Alto**. Además coordino señales de alarma y gestiono incidencias en Verisure, así que estoy acostumbrado a la fiabilidad y a mantener la calma bajo presión. Estudio ASIR, acabo de empezar Ingeniería Informática y quiero dedicarme a **redes, sistemas y ciberseguridad**. Busco mi primer puesto como técnico junior.
+## 🚁 Alba Aérea
 
-## 🚀 Proyectos
+A platform to manage drone fleets for agriculture (seeding, surveillance and pest detection, irrigation), with a ground-control-style web dashboard and a 3D digital twin. I design and run the whole infrastructure on my own servers.
 
-### 🚁 AgroDrone (TFG)
-Plataforma para gestionar flotas de drones: planifica misiones y sigue la telemetría en un panel web en tiempo real.
+- **Infrastructure:** Proxmox VE with LXC containers, segmented internal network, NAT, default-deny policy
+- **Network & security:** nftables firewalls, self-hosted DNS (BIND9), Netbird tunnel for remote access and off-site backups
+- **Monitoring & backups:** Prometheus, Grafana, Proxmox Backup Server
+- **Backend:** Python, FastAPI, MAVLink / DroneKit, tested with ArduPilot SITL
+- **Data:** PostgreSQL + PostGIS for missions and plots, Firebase Firestore for telemetry
+- **Frontend:** Leaflet.js (2D) and CesiumJS (3D)
 
-- **Tecnologías:** Python (FastAPI), MAVLink/DroneKit, ArduPilot SITL, PostgreSQL, Firebase, Docker, Nginx, Leaflet y CesiumJS
-- **Infraestructura:** Proxmox VE (VM y LXC), redes virtuales aisladas y firewall con política de denegar por defecto (PVE Firewall + UFW)
+## 🛠️ Tech I work with
 
-### 🏁 WRC · Gestión de campeonatos
-Web PHP/MySQL con roles de usuario, login con bcrypt, procedimientos almacenados y triggers.
+![Check Point](https://img.shields.io/badge/Check%20Point-E1007A?style=flat-square)
+![Palo Alto](https://img.shields.io/badge/Palo%20Alto-FA582D?style=flat-square&logo=paloaltonetworks&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white)
+![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 
-## 🛠️ Competencias
+## 📜 Certifications
 
-![Linux](https://img.shields.io/badge/Linux-Debian-A81D33?logo=debian&logoColor=white)
-![Proxmox](https://img.shields.io/badge/Proxmox-VE-E57000?logo=proxmox&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco-Packet_Tracer-1BA0D7?logo=cisco&logoColor=white)
-![Check Point](https://img.shields.io/badge/Check_Point-Firewall-e5007d)
-![Palo Alto](https://img.shields.io/badge/Palo_Alto-Firewall-fa582d)
-![Python](https://img.shields.io/badge/Python-FastAPI-3776AB?logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+Cisco Introduction to Networks · Linux Fundamentals (CNI) · MOS Excel · TOEIC B2 English
 
-- **Ciberseguridad:** reglas y políticas de firewall, NAT, VPN, revisión de logs e incidencias
-- **Redes:** OSPF, NAT/PAT, DNS maestro/esclavo, Wireshark
-- **Sistemas:** Proxmox VE, Docker, Nginx, LVM, RAID 5 (mdadm), OpenLDAP, VirtualBox
-- **Idiomas:** español y rumano (nativo) · catalán (profesional) · inglés (B2)
+## 🌍 Languages
 
-## 🎓 Objetivos e intereses
+Spanish (native) · Romanian (native) · Catalan (professional) · English (B2)
 
-- Especializarme en ciberseguridad de redes y firewalls
-- Profundizar en administración de sistemas Linux y virtualización
-- Seguir con proyectos propios que combinen infraestructura y desarrollo
+## 📫 Let's connect
 
-## 📫 Contacto
+If you work in networking, infrastructure or cybersecurity, I'd be happy to talk.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)]((https://www.linkedin.com/in/dragos-mihail-batin-01045b154 )
+[LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-URL)
